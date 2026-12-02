@@ -409,42 +409,12 @@
   </tbody>
 </table>
 
-<h4 id="pdf-annotation-dictionary">`Annotation` <span class="el-context">(annotation dictionary)</span></h4>
-<table class="data" aria-labelledby="pdf-annotation-dictionary">
+<h4 id="pdf-annotation-3d">`Annotation - PDF 1.6` <span class="el-context">(3D)</span></h4>
+<table class="data" aria-labelledby="pdf-annotation-3d">
   <tbody>
     <tr>
       <th>PDF Specification</th>
-      <td>ISO 32000-2:2020, 12.5.2, Annotation dictionaries, Table 166</td>
-    </tr>
-    <tr>
-      <th>ARIA Specification</th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th>MSAA + IAccessible2</th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="User Interface Automation">UIA</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
-      <td>TBD</td>
-    </tr>
-  </tbody>
-</table>
-
-<h4 id="pdf-annotation-link">`Annotation` <span class="el-context">(Link)</span></h4>
-<table class="data" aria-labelledby="pdf-annotation-link">
-  <tbody>
-    <tr>
-      <th>PDF Specification</th>
-      <td>ISO 32000-2:2020, 12.5.6.5 Link annotations, Table 176</td>
+      <td>ISO 32000-2:2020, 12.5.6.25 3D and RichMedia annotations</td>
     </tr>
     <tr>
       <th>ARIA Specification</th>
@@ -469,18 +439,18 @@
     <tr>
       <th><abbr title="Notes">Notes:</abbr></th>
       <td>
-        <span class="property"><code>Expose Contents entry.</code></span>
+        <span class="property"><code>Expose the Contents entry</code></span>
       </td>
     </tr>
   </tbody>
 </table>
 
-<h4 id="pdf-annotation-text">`Annotation` <span class="el-context">(Text)</span></h4>
-<table class="data" aria-labelledby="pdf-annotation-text">
+<h4 id="pdf-annotation-caret">`Annotation - PDF 1.5` <span class="el-context">(Caret (markup))</span></h4>
+<table class="data" aria-labelledby="pdf-annotation-caret">
   <tbody>
     <tr>
       <th>PDF Specification</th>
-      <td>ISO 32000-2:2020, 12.5.6.4 Text annotations, Table 175</td>
+      <td>ISO 32000-2:2020,12.5.6.11 Caret annotations, Table 183</td>
     </tr>
     <tr>
       <th>ARIA Specification</th>
@@ -505,109 +475,8 @@
     <tr>
       <th><abbr title="Notes">Notes:</abbr></th>
       <td>
-        <span class="property"><code>Expose Name entry. Expose RC and/or Contents entries, if present.
-</code></span>
+        <span class="property"><code>Expose RC and/or Contents entries, if present.</code></span>
       </td>
-    </tr>
-  </tbody>
-</table>
-
-<h4 id="pdf-annotation-widget">`Annotation - PDF 1.2` <span class="el-context">(Widget - see 8.10)</span></h4>
-<table class="data" aria-labelledby="pdf-annotation-widget">
-  <tbody>
-    <tr>
-      <th>PDF Specification</th>
-      <td>ISO 32000-2:2020, 12.5.6.19 Widget annotations, Table 191</td>
-    </tr>
-    <tr>
-      <th>ARIA Specification</th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th>MSAA + IAccessible2</th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="User Interface Automation">UIA</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="Notes">Notes:</abbr></th>
-      <td>
-        <span class="property"><code>Expose the Contents entry, if present.  Refer to other sections in this AAM for handling of Lbl structure elements in the context of Forms.</code></span>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-<h4 id="pdf-annotation-sound">`Annotation - PDF 1.2 - Deprecated in 2.0` <span class="el-context">(Sound)</span></h4>
-<table class="data" aria-labelledby="pdf-annotation-sound">
-  <tbody>
-    <tr>
-      <th>PDF Specification</th>
-      <td>ISO 32000-2:2020, 12.5.6.16 Sound annotations, Table 188</td>
-    </tr>
-    <tr>
-      <th>ARIA Specification</th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th>Analogous HTML Element</th>
-      <td><a class="html-mapping" href="#el-audio">Role: `audio`</a></td>
-    </tr>
-    <tr>
-      <th>MSAA + IAccessible2</th>
-      <td>Use HTML mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="User Interface Automation">UIA</abbr></th>
-      <td>Use HTML mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
-      <td>Use HTML mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
-      <td>Use HTML mapping</td>
-    </tr>
-  </tbody>
-</table>
-
-<h4 id="pdf-annotation-sound-movie">`Annotation - PDF 1.2 - Deprecated in 2.0` <span class="el-context">(Sound, Movie)</span></h4>
-<table class="data" aria-labelledby="pdf-annotation-sound-movie">
-  <tbody>
-    <tr>
-      <th>PDF Specification</th>
-      <td>ISO 32000-2:2020, 12.5.6.17 Movie annotations, Table 189</td>
-    </tr>
-    <tr>
-      <th>ARIA Specification</th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th>MSAA + IAccessible2</th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="User Interface Automation">UIA</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
-      <td>TBD</td>
     </tr>
   </tbody>
 </table>
@@ -644,6 +513,36 @@
       <td>
         <span class="property"><code>Expose RC and/or Contents entries, if present.</code></span>
       </td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="pdf-annotation-dictionary">`Annotation` <span class="el-context">(annotation dictionary)</span></h4>
+<table class="data" aria-labelledby="pdf-annotation-dictionary">
+  <tbody>
+    <tr>
+      <th>PDF Specification</th>
+      <td>ISO 32000-2:2020, 12.5.2, Annotation dictionaries, Table 166</td>
+    </tr>
+    <tr>
+      <th>ARIA Specification</th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th>MSAA + IAccessible2</th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="User Interface Automation">UIA</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
+      <td>TBD</td>
     </tr>
   </tbody>
 </table>
@@ -828,6 +727,114 @@
   </tbody>
 </table>
 
+<h4 id="pdf-annotation-link">`Annotation` <span class="el-context">(Link)</span></h4>
+<table class="data" aria-labelledby="pdf-annotation-link">
+  <tbody>
+    <tr>
+      <th>PDF Specification</th>
+      <td>ISO 32000-2:2020, 12.5.6.5 Link annotations, Table 176</td>
+    </tr>
+    <tr>
+      <th>ARIA Specification</th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th>MSAA + IAccessible2</th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="User Interface Automation">UIA</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="Notes">Notes:</abbr></th>
+      <td>
+        <span class="property"><code>Expose Contents entry.</code></span>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="pdf-annotation-polygon">`Annotation - PDF 1.5` <span class="el-context">(Polygon (markup))</span></h4>
+<table class="data" aria-labelledby="pdf-annotation-polygon">
+  <tbody>
+    <tr>
+      <th>PDF Specification</th>
+      <td>ISO 32000-2:2020, 12.5.6.9 Polygon and polyline annotations, Table 181</td>
+    </tr>
+    <tr>
+      <th>ARIA Specification</th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th>MSAA + IAccessible2</th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="User Interface Automation">UIA</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="Notes">Notes:</abbr></th>
+      <td>
+        <span class="property"><code>Expose RC and/or Contents entries, if present.</code></span>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="pdf-annotation-polyline">`Annotation - PDF 1.5` <span class="el-context">(PolyLine (markup))</span></h4>
+<table class="data" aria-labelledby="pdf-annotation-polyline">
+  <tbody>
+    <tr>
+      <th>PDF Specification</th>
+      <td>ISO 32000-2:2020, 12.5.6.9 Polygon and polyline annotations, Table 181</td>
+    </tr>
+    <tr>
+      <th>ARIA Specification</th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th>MSAA + IAccessible2</th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="User Interface Automation">UIA</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="Notes">Notes:</abbr></th>
+      <td>
+        <span class="property"><code>Expose RC and/or Contents entries, if present.</code></span>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
 <h4 id="pdf-annotation-popup">`Annotation - PDF 1.3` <span class="el-context">(Popup)</span></h4>
 <table class="data" aria-labelledby="pdf-annotation-popup">
   <tbody>
@@ -864,12 +871,356 @@
   </tbody>
 </table>
 
+<h4 id="pdf-annotation-printermark">`Annotation - PDF 1.4` <span class="el-context">(PrinterMark)</span></h4>
+<table class="data" aria-labelledby="pdf-annotation-printermark">
+  <tbody>
+    <tr>
+      <th>PDF Specification</th>
+      <td>ISO 32000-2:2020, 12.5.6.20 Printer’s mark annotations</td>
+    </tr>
+    <tr>
+      <th>ARIA Specification</th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th>MSAA + IAccessible2</th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="User Interface Automation">UIA</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="Notes">Notes:</abbr></th>
+      <td>
+        <span class="property"><code>Shall be an artifact - expose nothing</code></span>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="pdf-annotation-projection">`Annotation - PDF 2.0` <span class="el-context">(Projection)</span></h4>
+<table class="data" aria-labelledby="pdf-annotation-projection">
+  <tbody>
+    <tr>
+      <th>PDF Specification</th>
+      <td>ISO 32000-2:2020, 12.5.6.24 Projection annotations</td>
+    </tr>
+    <tr>
+      <th>ARIA Specification</th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th>MSAA + IAccessible2</th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="User Interface Automation">UIA</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="Notes">Notes:</abbr></th>
+      <td>
+        <span class="property"><code>Handle like markup and expose RC and/or Contents entries, if present.</code></span>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="pdf-annotation-redact">`Annotation - PDF 1.7` <span class="el-context">(Redact (markup))</span></h4>
+<table class="data" aria-labelledby="pdf-annotation-redact">
+  <tbody>
+    <tr>
+      <th>PDF Specification</th>
+      <td>ISO 32000-2:2020, 12.5.6.23 Redaction annotations, Table 195</td>
+    </tr>
+    <tr>
+      <th>ARIA Specification</th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th>MSAA + IAccessible2</th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="User Interface Automation">UIA</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
+      <td>TBD</td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="pdf-annotation-richmedia-audio">`Annotation - PDF 2.0` <span class="el-context">(RichMedia Audio only)</span></h4>
+<table class="data" aria-labelledby="pdf-annotation-richmedia-audio">
+  <tbody>
+    <tr>
+      <th>PDF Specification</th>
+      <td>ISO 32000-2:2020, 13.7.2 RichMedia annotations, Table 333</td>
+    </tr>
+    <tr>
+      <th>ARIA Specification</th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th>Analogous HTML Element</th>
+      <td><a class="html-mapping" href="#el-audio">Role: `audio`</a></td>
+    </tr>
+    <tr>
+      <th>MSAA + IAccessible2</th>
+      <td>Use HTML mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="User Interface Automation">UIA</abbr></th>
+      <td>Use HTML mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
+      <td>Use HTML mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
+      <td>Use HTML mapping</td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="pdf-annotation-richmedia-audio-video">`Annotation - PDF 2.0` <span class="el-context">(RichMedia Audio and Video content)</span></h4>
+<table class="data" aria-labelledby="pdf-annotation-richmedia-audio-video">
+  <tbody>
+    <tr>
+      <th>PDF Specification</th>
+      <td>ISO 32000-2:2020, 13.7.2 RichMedia annotations, Table 333</td>
+    </tr>
+    <tr>
+      <th>ARIA Specification</th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th>MSAA + IAccessible2</th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="User Interface Automation">UIA</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="Notes">Notes:</abbr></th>
+      <td>
+        <span class="property"><code>Expose the Contents entry</code></span>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="pdf-annotation-richmedia-video">`Annotation - PDF 2.0` <span class="el-context">(RichMedia Video only)</span></h4>
+<table class="data" aria-labelledby="pdf-annotation-richmedia-video">
+  <tbody>
+    <tr>
+      <th>PDF Specification</th>
+      <td>ISO 32000-2:2020, 13.7.2 RichMedia annotations, Table 333</td>
+    </tr>
+    <tr>
+      <th>ARIA Specification</th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th>MSAA + IAccessible2</th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="User Interface Automation">UIA</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="Notes">Notes:</abbr></th>
+      <td>
+        <span class="property"><code>Expose the Contents entry</code></span>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="pdf-annotation-screen">`Annotation - PDF 1.5` <span class="el-context">(Screen)</span></h4>
+<table class="data" aria-labelledby="pdf-annotation-screen">
+  <tbody>
+    <tr>
+      <th>PDF Specification</th>
+      <td>ISO 32000-2:2020, 12.5.6.18 Screen annotations, Table 190</td>
+    </tr>
+    <tr>
+      <th>ARIA Specification</th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th>MSAA + IAccessible2</th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="User Interface Automation">UIA</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="Notes">Notes:</abbr></th>
+      <td>
+        <span class="property"><code>Expose the Contents entry.</code></span>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="pdf-annotation-sound">`Annotation - PDF 1.2 - Deprecated in 2.0` <span class="el-context">(Sound)</span></h4>
+<table class="data" aria-labelledby="pdf-annotation-sound">
+  <tbody>
+    <tr>
+      <th>PDF Specification</th>
+      <td>ISO 32000-2:2020, 12.5.6.16 Sound annotations, Table 188</td>
+    </tr>
+    <tr>
+      <th>ARIA Specification</th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th>Analogous HTML Element</th>
+      <td><a class="html-mapping" href="#el-audio">Role: `audio`</a></td>
+    </tr>
+    <tr>
+      <th>MSAA + IAccessible2</th>
+      <td>Use HTML mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="User Interface Automation">UIA</abbr></th>
+      <td>Use HTML mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
+      <td>Use HTML mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
+      <td>Use HTML mapping</td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="pdf-annotation-sound-movie">`Annotation - PDF 1.2 - Deprecated in 2.0` <span class="el-context">(Sound, Movie)</span></h4>
+<table class="data" aria-labelledby="pdf-annotation-sound-movie">
+  <tbody>
+    <tr>
+      <th>PDF Specification</th>
+      <td>ISO 32000-2:2020, 12.5.6.17 Movie annotations, Table 189</td>
+    </tr>
+    <tr>
+      <th>ARIA Specification</th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th>MSAA + IAccessible2</th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="User Interface Automation">UIA</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
+      <td>TBD</td>
+    </tr>
+  </tbody>
+</table>
+
 <h4 id="pdf-annotation-square">`Annotation - PDF 1.3` <span class="el-context">(Square (markup))</span></h4>
 <table class="data" aria-labelledby="pdf-annotation-square">
   <tbody>
     <tr>
       <th>PDF Specification</th>
       <td>ISO 32000-2:2020, 12.5.6.8 Square and circle annotations, Table 180</td>
+    </tr>
+    <tr>
+      <th>ARIA Specification</th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th>MSAA + IAccessible2</th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="User Interface Automation">UIA</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th><abbr title="Notes">Notes:</abbr></th>
+      <td>
+        <span class="property"><code>Expose RC and/or Contents entries, if present.</code></span>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="pdf-annotation-squiggly">`Annotation - PDF 1.4` <span class="el-context">(Squiggly (markup))</span></h4>
+<table class="data" aria-labelledby="pdf-annotation-squiggly">
+  <tbody>
+    <tr>
+      <th>PDF Specification</th>
+      <td>ISO 32000-2:2020, 12.5.6.10 Text markup annotations, Table 182</td>
     </tr>
     <tr>
       <th>ARIA Specification</th>
@@ -972,12 +1323,12 @@
   </tbody>
 </table>
 
-<h4 id="pdf-annotation-underline">`Annotation - PDF 1.3` <span class="el-context">(Underline (markup))</span></h4>
-<table class="data" aria-labelledby="pdf-annotation-underline">
+<h4 id="pdf-annotation-text">`Annotation` <span class="el-context">(Text)</span></h4>
+<table class="data" aria-labelledby="pdf-annotation-text">
   <tbody>
     <tr>
       <th>PDF Specification</th>
-      <td>ISO 32000-2:2020, 12.5.6.10 Text markup annotations, Table 182</td>
+      <td>ISO 32000-2:2020, 12.5.6.4 Text annotations, Table 175</td>
     </tr>
     <tr>
       <th>ARIA Specification</th>
@@ -1002,7 +1353,8 @@
     <tr>
       <th><abbr title="Notes">Notes:</abbr></th>
       <td>
-        <span class="property"><code>Expose RC and/or Contents entries, if present.</code></span>
+        <span class="property"><code>Expose Name entry. Expose RC and/or Contents entries, if present.
+</code></span>
       </td>
     </tr>
   </tbody>
@@ -1038,44 +1390,8 @@
   </tbody>
 </table>
 
-<h4 id="pdf-annotation-printermark">`Annotation - PDF 1.4` <span class="el-context">(PrinterMark)</span></h4>
-<table class="data" aria-labelledby="pdf-annotation-printermark">
-  <tbody>
-    <tr>
-      <th>PDF Specification</th>
-      <td>ISO 32000-2:2020, 12.5.6.20 Printer’s mark annotations</td>
-    </tr>
-    <tr>
-      <th>ARIA Specification</th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th>MSAA + IAccessible2</th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="User Interface Automation">UIA</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="Notes">Notes:</abbr></th>
-      <td>
-        <span class="property"><code>Shall be an artifact - expose nothing</code></span>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-<h4 id="pdf-annotation-squiggly">`Annotation - PDF 1.4` <span class="el-context">(Squiggly (markup))</span></h4>
-<table class="data" aria-labelledby="pdf-annotation-squiggly">
+<h4 id="pdf-annotation-underline">`Annotation - PDF 1.3` <span class="el-context">(Underline (markup))</span></h4>
+<table class="data" aria-labelledby="pdf-annotation-underline">
   <tbody>
     <tr>
       <th>PDF Specification</th>
@@ -1105,186 +1421,6 @@
       <th><abbr title="Notes">Notes:</abbr></th>
       <td>
         <span class="property"><code>Expose RC and/or Contents entries, if present.</code></span>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-<h4 id="pdf-annotation-caret">`Annotation - PDF 1.5` <span class="el-context">(Caret (markup))</span></h4>
-<table class="data" aria-labelledby="pdf-annotation-caret">
-  <tbody>
-    <tr>
-      <th>PDF Specification</th>
-      <td>ISO 32000-2:2020,12.5.6.11 Caret annotations, Table 183</td>
-    </tr>
-    <tr>
-      <th>ARIA Specification</th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th>MSAA + IAccessible2</th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="User Interface Automation">UIA</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="Notes">Notes:</abbr></th>
-      <td>
-        <span class="property"><code>Expose RC and/or Contents entries, if present.</code></span>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-<h4 id="pdf-annotation-polygon">`Annotation - PDF 1.5` <span class="el-context">(Polygon (markup))</span></h4>
-<table class="data" aria-labelledby="pdf-annotation-polygon">
-  <tbody>
-    <tr>
-      <th>PDF Specification</th>
-      <td>ISO 32000-2:2020, 12.5.6.9 Polygon and polyline annotations, Table 181</td>
-    </tr>
-    <tr>
-      <th>ARIA Specification</th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th>MSAA + IAccessible2</th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="User Interface Automation">UIA</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="Notes">Notes:</abbr></th>
-      <td>
-        <span class="property"><code>Expose RC and/or Contents entries, if present.</code></span>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-<h4 id="pdf-annotation-polyline">`Annotation - PDF 1.5` <span class="el-context">(PolyLine (markup))</span></h4>
-<table class="data" aria-labelledby="pdf-annotation-polyline">
-  <tbody>
-    <tr>
-      <th>PDF Specification</th>
-      <td>ISO 32000-2:2020, 12.5.6.9 Polygon and polyline annotations, Table 181</td>
-    </tr>
-    <tr>
-      <th>ARIA Specification</th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th>MSAA + IAccessible2</th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="User Interface Automation">UIA</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="Notes">Notes:</abbr></th>
-      <td>
-        <span class="property"><code>Expose RC and/or Contents entries, if present.</code></span>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-<h4 id="pdf-annotation-screen">`Annotation - PDF 1.5` <span class="el-context">(Screen)</span></h4>
-<table class="data" aria-labelledby="pdf-annotation-screen">
-  <tbody>
-    <tr>
-      <th>PDF Specification</th>
-      <td>ISO 32000-2:2020, 12.5.6.18 Screen annotations, Table 190</td>
-    </tr>
-    <tr>
-      <th>ARIA Specification</th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th>MSAA + IAccessible2</th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="User Interface Automation">UIA</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="Notes">Notes:</abbr></th>
-      <td>
-        <span class="property"><code>Expose the Contents entry.</code></span>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-<h4 id="pdf-annotation-3d">`Annotation - PDF 1.6` <span class="el-context">(3D)</span></h4>
-<table class="data" aria-labelledby="pdf-annotation-3d">
-  <tbody>
-    <tr>
-      <th>PDF Specification</th>
-      <td>ISO 32000-2:2020, 12.5.6.25 3D and RichMedia annotations</td>
-    </tr>
-    <tr>
-      <th>ARIA Specification</th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th>MSAA + IAccessible2</th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="User Interface Automation">UIA</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="Notes">Notes:</abbr></th>
-      <td>
-        <span class="property"><code>Expose the Contents entry</code></span>
       </td>
     </tr>
   </tbody>
@@ -1326,42 +1462,12 @@
   </tbody>
 </table>
 
-<h4 id="pdf-annotation-redact">`Annotation - PDF 1.7` <span class="el-context">(Redact (markup))</span></h4>
-<table class="data" aria-labelledby="pdf-annotation-redact">
+<h4 id="pdf-annotation-widget">`Annotation - PDF 1.2` <span class="el-context">(Widget - see 8.10)</span></h4>
+<table class="data" aria-labelledby="pdf-annotation-widget">
   <tbody>
     <tr>
       <th>PDF Specification</th>
-      <td>ISO 32000-2:2020, 12.5.6.23 Redaction annotations, Table 195</td>
-    </tr>
-    <tr>
-      <th>ARIA Specification</th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th>MSAA + IAccessible2</th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="User Interface Automation">UIA</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
-      <td>TBD</td>
-    </tr>
-  </tbody>
-</table>
-
-<h4 id="pdf-annotation-projection">`Annotation - PDF 2.0` <span class="el-context">(Projection)</span></h4>
-<table class="data" aria-labelledby="pdf-annotation-projection">
-  <tbody>
-    <tr>
-      <th>PDF Specification</th>
-      <td>ISO 32000-2:2020, 12.5.6.24 Projection annotations</td>
+      <td>ISO 32000-2:2020, 12.5.6.19 Widget annotations, Table 191</td>
     </tr>
     <tr>
       <th>ARIA Specification</th>
@@ -1386,113 +1492,7 @@
     <tr>
       <th><abbr title="Notes">Notes:</abbr></th>
       <td>
-        <span class="property"><code>Handle like markup and expose RC and/or Contents entries, if present.</code></span>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-<h4 id="pdf-annotation-richmedia-audio-video">`Annotation - PDF 2.0` <span class="el-context">(RichMedia Audio and Video content)</span></h4>
-<table class="data" aria-labelledby="pdf-annotation-richmedia-audio-video">
-  <tbody>
-    <tr>
-      <th>PDF Specification</th>
-      <td>ISO 32000-2:2020, 13.7.2 RichMedia annotations, Table 333</td>
-    </tr>
-    <tr>
-      <th>ARIA Specification</th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th>MSAA + IAccessible2</th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="User Interface Automation">UIA</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="Notes">Notes:</abbr></th>
-      <td>
-        <span class="property"><code>Expose the Contents entry</code></span>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-<h4 id="pdf-annotation-richmedia-audio">`Annotation - PDF 2.0` <span class="el-context">(RichMedia Audio only)</span></h4>
-<table class="data" aria-labelledby="pdf-annotation-richmedia-audio">
-  <tbody>
-    <tr>
-      <th>PDF Specification</th>
-      <td>ISO 32000-2:2020, 13.7.2 RichMedia annotations, Table 333</td>
-    </tr>
-    <tr>
-      <th>ARIA Specification</th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th>Analogous HTML Element</th>
-      <td><a class="html-mapping" href="#el-audio">Role: `audio`</a></td>
-    </tr>
-    <tr>
-      <th>MSAA + IAccessible2</th>
-      <td>Use HTML mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="User Interface Automation">UIA</abbr></th>
-      <td>Use HTML mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
-      <td>Use HTML mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
-      <td>Use HTML mapping</td>
-    </tr>
-  </tbody>
-</table>
-
-<h4 id="pdf-annotation-richmedia-video">`Annotation - PDF 2.0` <span class="el-context">(RichMedia Video only)</span></h4>
-<table class="data" aria-labelledby="pdf-annotation-richmedia-video">
-  <tbody>
-    <tr>
-      <th>PDF Specification</th>
-      <td>ISO 32000-2:2020, 13.7.2 RichMedia annotations, Table 333</td>
-    </tr>
-    <tr>
-      <th>ARIA Specification</th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th>MSAA + IAccessible2</th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="User Interface Automation">UIA</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
-      <td>TBD</td>
-    </tr>
-    <tr>
-      <th><abbr title="Notes">Notes:</abbr></th>
-      <td>
-        <span class="property"><code>Expose the Contents entry</code></span>
+        <span class="property"><code>Expose the Contents entry, if present.  Refer to other sections in this AAM for handling of Lbl structure elements in the context of Forms.</code></span>
       </td>
     </tr>
   </tbody>
@@ -1580,6 +1580,36 @@
               </tr>
             </tbody>
           </table>
+
+<h4 id="pdf-associated-file-mathml-content">`Content of the Associated File` <span class="el-context">(Associated File with `AFRelationship` Supplement and when `Subtype` = `MathML`)</span></h4>
+<table class="data" aria-labelledby="pdf-associated-file-mathml-content">
+  <tbody>
+    <tr>
+      <th>PDF Specification</th>
+      <td>ISO 32000-2:2020, 14.7.2 Structure hierarchy, Table 355</td>
+    </tr>
+    <tr>
+      <th>ARIA Specification</th>
+      <td><a class="core-mapping" href="#role-map-math">Role: `math`</a></td>
+    </tr>
+    <tr>
+      <th>MSAA + IAccessible2</th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="User Interface Automation">UIA</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+  </tbody>
+</table>
 
           <h4 id="pdf-attribute-textdecorationtype-underline"><code> Attribute (TextDecorationType Underline)</code></h4>
           <table class="data" aria-labelledby="pdf-attribute-textdecorationtype-underline">
@@ -1873,36 +1903,6 @@
     <tr>
       <th>Analogous HTML Element</th>
       <td><a class="html-mapping" href="#el-code">Role: `code`</a></td>
-    </tr>
-    <tr>
-      <th>MSAA + IAccessible2</th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="User Interface Automation">UIA</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-  </tbody>
-</table>
-
-<h4 id="pdf-associated-file-mathml-content">`Content of the Associated File` <span class="el-context">(Associated File with `AFRelationship` Supplement and when `Subtype` = `MathML`)</span></h4>
-<table class="data" aria-labelledby="pdf-associated-file-mathml-content">
-  <tbody>
-    <tr>
-      <th>PDF Specification</th>
-      <td>ISO 32000-2:2020, 14.7.2 Structure hierarchy, Table 355</td>
-    </tr>
-    <tr>
-      <th>ARIA Specification</th>
-      <td><a class="core-mapping" href="#role-map-math">Role: `math`</a></td>
     </tr>
     <tr>
       <th>MSAA + IAccessible2</th>
@@ -2335,42 +2335,6 @@
   </tbody>
 </table>
 
-<h4 id="pdf-entry-ref">`Entry` <span class="el-context">(Ref)</span></h4>
-<table class="data" aria-labelledby="pdf-entry-ref">
-  <tbody>
-    <tr>
-      <th>PDF Specification</th>
-      <td>ISO 32000-2:2020, 14.7.2 Structure hierarchy, Table 355</td>
-    </tr>
-    <tr>
-      <th>ARIA Specification</th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th>MSAA + IAccessible2</th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="User Interface Automation">UIA</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="Notes">Notes:</abbr></th>
-      <td>
-        <span class="property"><code>Ref entry not only needs to be exposed but processors should also provide the functionality to go to wherever the Ref entry is pointing!</code></span>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
 <h4 id="pdf-entry-phoneme">`Entry - Structure element` <span class="el-context">(Phoneme - PDF 2.0)</span></h4>
 <table class="data" aria-labelledby="pdf-entry-phoneme">
   <tbody>
@@ -2461,6 +2425,72 @@
   </tbody>
 </table>
 
+<h4 id="pdf-entry-ref">`Entry` <span class="el-context">(Ref)</span></h4>
+<table class="data" aria-labelledby="pdf-entry-ref">
+  <tbody>
+    <tr>
+      <th>PDF Specification</th>
+      <td>ISO 32000-2:2020, 14.7.2 Structure hierarchy, Table 355</td>
+    </tr>
+    <tr>
+      <th>ARIA Specification</th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th>MSAA + IAccessible2</th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="User Interface Automation">UIA</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="Notes">Notes:</abbr></th>
+      <td>
+        <span class="property"><code>Ref entry not only needs to be exposed but processors should also provide the functionality to go to wherever the Ref entry is pointing!</code></span>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="pdf-fenote-block">`FENote` <span class="el-context">(NoteType = None, Placement = Block)</span></h4>
+<table class="data" aria-labelledby="pdf-fenote-block">
+  <tbody>
+    <tr>
+      <th>PDF Specification</th>
+      <td>ISO 32000-2:2020, 14.8.4.5 Block level structure types, Table 366</td>
+    </tr>
+    <tr>
+      <th>ARIA Specification</th>
+      <td><a class="core-mapping" href="#role-map-generic">Role: `generic`</a></td>
+    </tr>
+    <tr>
+      <th>MSAA + IAccessible2</th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="User Interface Automation">UIA</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+  </tbody>
+</table>
+
 <h4 id="pdf-fenote-endnote">`FENote` <span class="el-context">(NoteType = Endnote)</span></h4>
 <table class="data" aria-labelledby="pdf-fenote-endnote">
   <tbody>
@@ -2525,36 +2555,6 @@
   </tbody>
 </table>
 
-<h4 id="pdf-fenote-block">`FENote` <span class="el-context">(NoteType = None, Placement = Block)</span></h4>
-<table class="data" aria-labelledby="pdf-fenote-block">
-  <tbody>
-    <tr>
-      <th>PDF Specification</th>
-      <td>ISO 32000-2:2020, 14.8.4.5 Block level structure types, Table 366</td>
-    </tr>
-    <tr>
-      <th>ARIA Specification</th>
-      <td><a class="core-mapping" href="#role-map-generic">Role: `generic`</a></td>
-    </tr>
-    <tr>
-      <th>MSAA + IAccessible2</th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="User Interface Automation">UIA</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-  </tbody>
-</table>
-
 <h4 id="pdf-fenote-inline">`FENote` <span class="el-context">(NoteType = None, Placement = Inline)</span></h4>
 <table class="data" aria-labelledby="pdf-fenote-inline">
   <tbody>
@@ -2569,36 +2569,6 @@
     <tr>
       <th>Analogous HTML Element</th>
       <td><a class="html-mapping" href="#el-p">Role: `p`</a></td>
-    </tr>
-    <tr>
-      <th>MSAA + IAccessible2</th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="User Interface Automation">UIA</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-  </tbody>
-</table>
-
-<h4 id="pdf-figure-inline">`Figure` <span class="el-context">(`Placement` is `Inline`)</span></h4>
-<table class="data" aria-labelledby="pdf-figure-inline">
-  <tbody>
-    <tr>
-      <th>PDF Specification</th>
-      <td>ISO 32000-2:2020, 14.8.4.8.5 Figure structure type, Table 373</td>
-    </tr>
-    <tr>
-      <th>ARIA Specification</th>
-      <td><a class="core-mapping" href="#role-map-image">Role: `image`</a></td>
     </tr>
     <tr>
       <th>MSAA + IAccessible2</th>
@@ -2659,6 +2629,36 @@
   </tbody>
 </table>
 
+<h4 id="pdf-figure-inline">`Figure` <span class="el-context">(`Placement` is `Inline`)</span></h4>
+<table class="data" aria-labelledby="pdf-figure-inline">
+  <tbody>
+    <tr>
+      <th>PDF Specification</th>
+      <td>ISO 32000-2:2020, 14.8.4.8.5 Figure structure type, Table 373</td>
+    </tr>
+    <tr>
+      <th>ARIA Specification</th>
+      <td><a class="core-mapping" href="#role-map-image">Role: `image`</a></td>
+    </tr>
+    <tr>
+      <th>MSAA + IAccessible2</th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="User Interface Automation">UIA</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+  </tbody>
+</table>
+
 <h4 id="pdf-form">`Form` <span class="el-context">(contains a child widget)</span></h4>
 <table class="data" aria-labelledby="pdf-form">
   <tbody>
@@ -2696,20 +2696,16 @@
   </tbody>
 </table>
 
-<h4 id="pdf-form-printfield">`Form` <span class="el-context">(printfield attribute - no widget, etc., inside (just content inside))</span></h4>
-<table class="data" aria-labelledby="pdf-form-printfield">
+<h4 id="pdf-form-field">`Form field` <span class="el-context">(unspecified field type)</span></h4>
+<table class="data" aria-labelledby="pdf-form-field">
   <tbody>
     <tr>
       <th>PDF Specification</th>
-      <td>ISO 32000-2:2020, 14.8.4.7.2 General inline level structure types, Table 368</td>
+      <td>ISO 32000-2:2020, 12.7.4 Field dictionaries, Table 226</td>
     </tr>
     <tr>
       <th>ARIA Specification</th>
       <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th>Analogous HTML Element</th>
-      <td>Role: `p`</td>
     </tr>
     <tr>
       <th>MSAA + IAccessible2</th>
@@ -2727,6 +2723,12 @@
       <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
       <td>Use WAI-ARIA mapping</td>
     </tr>
+    <tr>
+      <th><abbr title="Notes">Notes:</abbr></th>
+      <td>
+        <span class="property"><code>Expose the TU and Contents entries if present.</code></span>
+      </td>
+    </tr>
   </tbody>
 </table>
 
@@ -2736,6 +2738,78 @@
     <tr>
       <th>PDF Specification</th>
       <td>ISO 32000-2:2020, 12.7.5.2.3 Check boxes, Table 230</td>
+    </tr>
+    <tr>
+      <th>ARIA Specification</th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th>MSAA + IAccessible2</th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="User Interface Automation">UIA</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="Notes">Notes:</abbr></th>
+      <td>
+        <span class="property"><code>Expose the TU and Contents entries if present.</code></span>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="pdf-form-field-combo-boxes">`Form field` <span class="el-context">(Choice field combo boxes)</span></h4>
+<table class="data" aria-labelledby="pdf-form-field-combo-boxes">
+  <tbody>
+    <tr>
+      <th>PDF Specification</th>
+      <td>ISO 32000-2:2020, 12.7.5.4 Choice fields, Table 234</td>
+    </tr>
+    <tr>
+      <th>ARIA Specification</th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th>MSAA + IAccessible2</th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="User Interface Automation">UIA</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="Notes">Notes:</abbr></th>
+      <td>
+        <span class="property"><code>Expose the TU and Contents entries if present.</code></span>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="pdf-form-field-list-boxes">`Form field` <span class="el-context">(Choice field list boxes)</span></h4>
+<table class="data" aria-labelledby="pdf-form-field-list-boxes">
+  <tbody>
+    <tr>
+      <th>PDF Specification</th>
+      <td>ISO 32000-2:2020, 12.7.5.4 Choice fields, Table 234</td>
     </tr>
     <tr>
       <th>ARIA Specification</th>
@@ -2882,78 +2956,6 @@
   </tbody>
 </table>
 
-<h4 id="pdf-form-field-combo-boxes">`Form field` <span class="el-context">(Choice field combo boxes)</span></h4>
-<table class="data" aria-labelledby="pdf-form-field-combo-boxes">
-  <tbody>
-    <tr>
-      <th>PDF Specification</th>
-      <td>ISO 32000-2:2020, 12.7.5.4 Choice fields, Table 234</td>
-    </tr>
-    <tr>
-      <th>ARIA Specification</th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th>MSAA + IAccessible2</th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="User Interface Automation">UIA</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="Notes">Notes:</abbr></th>
-      <td>
-        <span class="property"><code>Expose the TU and Contents entries if present.</code></span>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-<h4 id="pdf-form-field-list-boxes">`Form field` <span class="el-context">(Choice field list boxes)</span></h4>
-<table class="data" aria-labelledby="pdf-form-field-list-boxes">
-  <tbody>
-    <tr>
-      <th>PDF Specification</th>
-      <td>ISO 32000-2:2020, 12.7.5.4 Choice fields, Table 234</td>
-    </tr>
-    <tr>
-      <th>ARIA Specification</th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th>MSAA + IAccessible2</th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="User Interface Automation">UIA</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="Notes">Notes:</abbr></th>
-      <td>
-        <span class="property"><code>Expose the TU and Contents entries if present.</code></span>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
 <h4 id="pdf-form-field-signature-field">`Form field` <span class="el-context">(Signature field)</span></h4>
 <table class="data" aria-labelledby="pdf-form-field-signature-field">
   <tbody>
@@ -3026,16 +3028,20 @@
   </tbody>
 </table>
 
-<h4 id="pdf-form-field">`Form field` <span class="el-context">(unspecified field type)</span></h4>
-<table class="data" aria-labelledby="pdf-form-field">
+<h4 id="pdf-form-printfield">`Form` <span class="el-context">(printfield attribute - no widget, etc., inside (just content inside))</span></h4>
+<table class="data" aria-labelledby="pdf-form-printfield">
   <tbody>
     <tr>
       <th>PDF Specification</th>
-      <td>ISO 32000-2:2020, 12.7.4 Field dictionaries, Table 226</td>
+      <td>ISO 32000-2:2020, 14.8.4.7.2 General inline level structure types, Table 368</td>
     </tr>
     <tr>
       <th>ARIA Specification</th>
       <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th>Analogous HTML Element</th>
+      <td>Role: `p`</td>
     </tr>
     <tr>
       <th>MSAA + IAccessible2</th>
@@ -3053,11 +3059,35 @@
       <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
       <td>Use WAI-ARIA mapping</td>
     </tr>
+  </tbody>
+</table>
+
+<h4 id="pdf-formula-alt">`Formula` <span class="el-context">(`MathML` and Associated Files are not present AND `Alt` (or `ActualText`) is present)</span></h4>
+<table class="data" aria-labelledby="pdf-formula-alt">
+  <tbody>
     <tr>
-      <th><abbr title="Notes">Notes:</abbr></th>
-      <td>
-        <span class="property"><code>Expose the TU and Contents entries if present.</code></span>
-      </td>
+      <th>PDF Specification</th>
+      <td>ISO 32000-2:2020, 14.8.4.8.6 Formula structure type, Table 374</td>
+    </tr>
+    <tr>
+      <th>ARIA Specification</th>
+      <td><a class="core-mapping" href="#role-map-figure">Role: `figure`</a></td>
+    </tr>
+    <tr>
+      <th>MSAA + IAccessible2</th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="User Interface Automation">UIA</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
     </tr>
   </tbody>
 </table>
@@ -3094,36 +3124,6 @@
       <td>
         <span class="property"><code>Use the MathML. Ignore any Associated File. Ignore Alt. </code></span>
       </td>
-    </tr>
-  </tbody>
-</table>
-
-<h4 id="pdf-formula-alt">`Formula` <span class="el-context">(`MathML` and Associated Files are not present AND `Alt` (or `ActualText`) is present)</span></h4>
-<table class="data" aria-labelledby="pdf-formula-alt">
-  <tbody>
-    <tr>
-      <th>PDF Specification</th>
-      <td>ISO 32000-2:2020, 14.8.4.8.6 Formula structure type, Table 374</td>
-    </tr>
-    <tr>
-      <th>ARIA Specification</th>
-      <td><a class="core-mapping" href="#role-map-figure">Role: `figure`</a></td>
-    </tr>
-    <tr>
-      <th>MSAA + IAccessible2</th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="User Interface Automation">UIA</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
     </tr>
   </tbody>
 </table>
@@ -3429,137 +3429,85 @@
   </tbody>
 </table>
 
-<h4 id="pdf-list-description">`L` <span class="el-context">(ListNumbering = Description. Placement = Block or Inline)</span></h4>
-<table class="data" aria-labelledby="pdf-list-description">
-  <tbody>
-    <tr>
-      <th>PDF Specification</th>
-      <td>ISO 32000-2:2020, 14.8.4.8.2 Standard structure types for lists, Table 370</td>
-    </tr>
-    <tr>
-      <th>ARIA Specification</th>
-      <td><a class="core-mapping" href="#role-map-list">Role: `list`</a></td>
-    </tr>
-    <tr>
-      <th>MSAA + IAccessible2</th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="User Interface Automation">UIA</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-  </tbody>
-</table>
+          <h4 id="pdf-lbl"><code> Lbl</code> (Not associated with a Form element)</h4>
+          <table class="data" aria-labelledby="pdf-lbl">
+            <tbody>
+              <tr>
+                <th>ARIA Specification</th>
+                <td>
+                  <a class="core-mapping" href="#role-map-generic">Role: <code>generic</code></a>
+                </td>
+              </tr>
+              <tr>
+                <th>Analogous HTML Element</th>
+                <td>Use WAI-ARIA mapping</td>
+              </tr>
+              <tr>
+                <th>MSAA + IAccessible2</th>
+                <td>Use WAI-ARIA mapping</td>
+              </tr>
+              <tr>
+                <th><abbr title="User Interface Automation">UIA</abbr></th>
+                <td>Use WAI-ARIA mapping</td>
+              </tr>
+              <tr>
+                <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
+                <td>Use WAI-ARIA mapping</td>
+              </tr>
+              <tr>
+                <th>
+                  <abbr title="macOS Accessibility Protocol">AX API</abbr><sup>[<a href="#ftn.note1">Note 1</a>]</sup>
+                </th>
+                <td>Use WAI-ARIA mapping</td>
+              </tr>
+              <tr>
+                <th><abbr title="Notes">Notes:</abbr></th>
+                <td>Label types, especially for lists in UA-2, will receive further guidance at a future time.</td>
+              </tr>
+            </tbody>
+          </table>
 
-<h4 id="pdf-list-none">`L` <span class="el-context">(ListNumbering = None. Placement = Block or Inline)</span></h4>
-<table class="data" aria-labelledby="pdf-list-none">
-  <tbody>
-    <tr>
-      <th>PDF Specification</th>
-      <td>ISO 32000-2:2020, 14.8.4.8.2 Standard structure types for lists, Table 370</td>
-    </tr>
-    <tr>
-      <th>ARIA Specification</th>
-      <td><a class="core-mapping" href="#role-map-list">Role: `list`</a></td>
-    </tr>
-    <tr>
-      <th>MSAA + IAccessible2</th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="User Interface Automation">UIA</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="Notes">Notes:</abbr></th>
-      <td>
-        <span class="property"><code>The default ListNumbering value, unless otherwise explicitly set, is "None."</code></span>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-<h4 id="pdf-list-ordered">`L` <span class="el-context">(ListNumbering = one of: Ordered, Decimal, UpperRoman, LowerRoman, UpperAlpha or LowerAlpha. Placement = Block or Inline)</span></h4>
-<table class="data" aria-labelledby="pdf-list-ordered">
-  <tbody>
-    <tr>
-      <th>PDF Specification</th>
-      <td>ISO 32000-2:2020, 14.8.4.8.2 Standard structure types for lists, Table 370</td>
-    </tr>
-    <tr>
-      <th>ARIA Specification</th>
-      <td><a class="core-mapping" href="#role-map-list">Role: `list`</a></td>
-    </tr>
-    <tr>
-      <th>MSAA + IAccessible2</th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="User Interface Automation">UIA</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-  </tbody>
-</table>
-
-<h4 id="pdf-list-unordered">`L` <span class="el-context">(ListNumbering = Unordered. Placement = Block or Inline)</span></h4>
-<table class="data" aria-labelledby="pdf-list-unordered">
-  <tbody>
-    <tr>
-      <th>PDF Specification</th>
-      <td>ISO 32000-2:2020, 14.8.4.8.2 Standard structure types for lists, Table 370</td>
-    </tr>
-    <tr>
-      <th>ARIA Specification</th>
-      <td><a class="core-mapping" href="#role-map-list">Role: `list`</a></td>
-    </tr>
-    <tr>
-      <th>MSAA + IAccessible2</th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="User Interface Automation">UIA</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
-      <td>Use WAI-ARIA mapping</td>
-    </tr>
-    <tr>
-      <th><abbr title="Notes">Notes:</abbr></th>
-      <td>
-        <span class="property"><code>Unordered ListNumbering may be Unordered, Disc, Circle, or Square. This does not apply to lists whose ListNumbering is Description.</code></span>
-      </td>
-    </tr>
-  </tbody>
-</table>
+          <h4 id="pdf-lbl-2.0"><code> Lbl (ListNumbering, Description, New ListNumbering in PDF 2.0)</code></h4>
+          <table class="data" aria-labelledby="pdf-lbl-2.0">
+            <tbody>
+              <tr>
+                <th>ARIA Specification</th>
+                <td>
+                  <a class="core-mapping" href="#role-map-term">Role: <code>term </code></a>
+                </td>
+              </tr>
+              <tr>
+                <th>Analogous HTML Element</th>
+                <td>
+                  <a class="html-mapping" href="#el-dt">Role: <code>dt</code></a>
+                </td>
+              </tr>
+              <tr>
+                <th>MSAA + IAccessible2</th>
+                <td>Use WAI-ARIA mapping</td>
+              </tr>
+              <tr>
+                <th><abbr title="User Interface Automation">UIA</abbr></th>
+                <td>Use WAI-ARIA mapping</td>
+              </tr>
+              <tr>
+                <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
+                <td>Use WAI-ARIA mapping</td>
+              </tr>
+              <tr>
+                <th>
+                  <abbr title="macOS Accessibility Protocol">AX API</abbr><sup>[<a href="#ftn.note1">Note 1</a>]</sup>
+                </th>
+                <td>Use WAI-ARIA mapping</td>
+              </tr>
+              <tr>
+                <th><abbr title="Notes">Notes:</abbr></th>
+                <td>
+                  <span class="property">Note from PDFa: <code> Use WAI-ARIA mapping - BUT - "computed role" may change</code></span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
 
           <h4 id="pdf-lbl-forms"><code> Lbl</code> (associated with a Form element)</h4>
           <table class="data" aria-labelledby="pdf-lbl-forms">
@@ -3630,86 +3578,6 @@
     </tr>
   </tbody>
 </table>
-
-          <h4 id="pdf-lbl-2.0"><code> Lbl (ListNumbering, Description, New ListNumbering in PDF 2.0)</code></h4>
-          <table class="data" aria-labelledby="pdf-lbl-2.0">
-            <tbody>
-              <tr>
-                <th>ARIA Specification</th>
-                <td>
-                  <a class="core-mapping" href="#role-map-term">Role: <code>term </code></a>
-                </td>
-              </tr>
-              <tr>
-                <th>Analogous HTML Element</th>
-                <td>
-                  <a class="html-mapping" href="#el-dt">Role: <code>dt</code></a>
-                </td>
-              </tr>
-              <tr>
-                <th>MSAA + IAccessible2</th>
-                <td>Use WAI-ARIA mapping</td>
-              </tr>
-              <tr>
-                <th><abbr title="User Interface Automation">UIA</abbr></th>
-                <td>Use WAI-ARIA mapping</td>
-              </tr>
-              <tr>
-                <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
-                <td>Use WAI-ARIA mapping</td>
-              </tr>
-              <tr>
-                <th>
-                  <abbr title="macOS Accessibility Protocol">AX API</abbr><sup>[<a href="#ftn.note1">Note 1</a>]</sup>
-                </th>
-                <td>Use WAI-ARIA mapping</td>
-              </tr>
-              <tr>
-                <th><abbr title="Notes">Notes:</abbr></th>
-                <td>
-                  <span class="property">Note from PDFa: <code> Use WAI-ARIA mapping - BUT - "computed role" may change</code></span>
-                </td>
-              </tr>
-            </tbody>
-          </table>
-
-          <h4 id="pdf-lbl"><code> Lbl</code> (Not associated with a Form element)</h4>
-          <table class="data" aria-labelledby="pdf-lbl">
-            <tbody>
-              <tr>
-                <th>ARIA Specification</th>
-                <td>
-                  <a class="core-mapping" href="#role-map-generic">Role: <code>generic</code></a>
-                </td>
-              </tr>
-              <tr>
-                <th>Analogous HTML Element</th>
-                <td>Use WAI-ARIA mapping</td>
-              </tr>
-              <tr>
-                <th>MSAA + IAccessible2</th>
-                <td>Use WAI-ARIA mapping</td>
-              </tr>
-              <tr>
-                <th><abbr title="User Interface Automation">UIA</abbr></th>
-                <td>Use WAI-ARIA mapping</td>
-              </tr>
-              <tr>
-                <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
-                <td>Use WAI-ARIA mapping</td>
-              </tr>
-              <tr>
-                <th>
-                  <abbr title="macOS Accessibility Protocol">AX API</abbr><sup>[<a href="#ftn.note1">Note 1</a>]</sup>
-                </th>
-                <td>Use WAI-ARIA mapping</td>
-              </tr>
-              <tr>
-                <th><abbr title="Notes">Notes:</abbr></th>
-                <td>Label types, especially for lists in UA-2, will receive further guidance at a future time.</td>
-              </tr>
-            </tbody>
-          </table>
 
 <h4 id="pdf-lbody">`LBody`</h4>
 <table class="data" aria-labelledby="pdf-lbody">
@@ -3886,6 +3754,138 @@
               </tr>
             </tbody>
           </table>
+
+<h4 id="pdf-list-description">`L` <span class="el-context">(ListNumbering = Description. Placement = Block or Inline)</span></h4>
+<table class="data" aria-labelledby="pdf-list-description">
+  <tbody>
+    <tr>
+      <th>PDF Specification</th>
+      <td>ISO 32000-2:2020, 14.8.4.8.2 Standard structure types for lists, Table 370</td>
+    </tr>
+    <tr>
+      <th>ARIA Specification</th>
+      <td><a class="core-mapping" href="#role-map-list">Role: `list`</a></td>
+    </tr>
+    <tr>
+      <th>MSAA + IAccessible2</th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="User Interface Automation">UIA</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="pdf-list-none">`L` <span class="el-context">(ListNumbering = None. Placement = Block or Inline)</span></h4>
+<table class="data" aria-labelledby="pdf-list-none">
+  <tbody>
+    <tr>
+      <th>PDF Specification</th>
+      <td>ISO 32000-2:2020, 14.8.4.8.2 Standard structure types for lists, Table 370</td>
+    </tr>
+    <tr>
+      <th>ARIA Specification</th>
+      <td><a class="core-mapping" href="#role-map-list">Role: `list`</a></td>
+    </tr>
+    <tr>
+      <th>MSAA + IAccessible2</th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="User Interface Automation">UIA</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="Notes">Notes:</abbr></th>
+      <td>
+        <span class="property"><code>The default ListNumbering value, unless otherwise explicitly set, is "None."</code></span>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="pdf-list-ordered">`L` <span class="el-context">(ListNumbering = one of: Ordered, Decimal, UpperRoman, LowerRoman, UpperAlpha or LowerAlpha. Placement = Block or Inline)</span></h4>
+<table class="data" aria-labelledby="pdf-list-ordered">
+  <tbody>
+    <tr>
+      <th>PDF Specification</th>
+      <td>ISO 32000-2:2020, 14.8.4.8.2 Standard structure types for lists, Table 370</td>
+    </tr>
+    <tr>
+      <th>ARIA Specification</th>
+      <td><a class="core-mapping" href="#role-map-list">Role: `list`</a></td>
+    </tr>
+    <tr>
+      <th>MSAA + IAccessible2</th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="User Interface Automation">UIA</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+  </tbody>
+</table>
+
+<h4 id="pdf-list-unordered">`L` <span class="el-context">(ListNumbering = Unordered. Placement = Block or Inline)</span></h4>
+<table class="data" aria-labelledby="pdf-list-unordered">
+  <tbody>
+    <tr>
+      <th>PDF Specification</th>
+      <td>ISO 32000-2:2020, 14.8.4.8.2 Standard structure types for lists, Table 370</td>
+    </tr>
+    <tr>
+      <th>ARIA Specification</th>
+      <td><a class="core-mapping" href="#role-map-list">Role: `list`</a></td>
+    </tr>
+    <tr>
+      <th>MSAA + IAccessible2</th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="User Interface Automation">UIA</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="macOS Accessibility Protocol">AX API</abbr></th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr>
+      <th><abbr title="Notes">Notes:</abbr></th>
+      <td>
+        <span class="property"><code>Unordered ListNumbering may be Unordered, Disc, Circle, or Square. This does not apply to lists whose ListNumbering is Description.</code></span>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 <h4 id="pdf-mathml">`math` <span class="el-context">(The `MathML` inside the Formula tag)</span></h4>
 <table class="data" aria-labelledby="pdf-mathml">
@@ -4599,8 +4599,8 @@
   </tbody>
 </table>
 
-<h4 id="pdf-th-scope-both-headers-set">`TH` <span class="el-context">(`Scope` = `Both` and `Headers` array is set)</span></h4>
-<table class="data" aria-labelledby="pdf-th-scope-both-headers-set">
+<h4 id="pdf-th-headers-set">`TH` <span class="el-context">(`Scope` is not set and `Headers` array is set)</span></h4>
+<table class="data" aria-labelledby="pdf-th-headers-set">
   <tbody>
     <tr>
       <th>PDF Specification</th>
@@ -4608,17 +4608,17 @@
     </tr>
     <tr>
       <th>ARIA Specification</th>
-      <td>TBD</td>
+      <td><a class="core-mapping" href="#role-map-cell">Role: `cell`</a></td>
     </tr>
     <tr>
       <th>Analogous HTML Element</th>
-      <td>Use WAI-ARIA mapping</td>
+      <td><a class="html-mapping" href="#el-th">Role: `th`</a></td>
     </tr>
     <tr><th>MSAA + IAccessible2</th><td>Use WAI-ARIA mapping</td></tr>
     <tr><th><abbr title="User Interface Automation">UIA</abbr></th><td>Use WAI-ARIA mapping</td></tr>
     <tr><th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th><td>Use WAI-ARIA mapping</td></tr>
     <tr><th><abbr title="macOS Accessibility Protocol">AX API</abbr></th><td>Use WAI-ARIA mapping</td></tr>
-    <tr><th><abbr title="Notes">Notes:</abbr></th><td></td></tr>
+    <tr><th><abbr title="Notes">Notes:</abbr></th><td><span class="property">Note from PDFa: HTML uses `Headers` array / IDs for `TH` and `TD`</span></td></tr>
   </tbody>
 </table>
 
@@ -4642,6 +4642,29 @@
     <tr><th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th><td>Use WAI-ARIA mapping</td></tr>
     <tr><th><abbr title="macOS Accessibility Protocol">AX API</abbr></th><td>Use WAI-ARIA mapping</td></tr>
     <tr><th><abbr title="Notes">Notes:</abbr></th><td>Expose the TH to both row and column navigation for cells within the scope</td></tr>
+  </tbody>
+</table>
+
+<h4 id="pdf-th-scope-both-headers-set">`TH` <span class="el-context">(`Scope` = `Both` and `Headers` array is set)</span></h4>
+<table class="data" aria-labelledby="pdf-th-scope-both-headers-set">
+  <tbody>
+    <tr>
+      <th>PDF Specification</th>
+      <td>ISO 32000-2:2020, 14.8.4.8.3 Table structure types, Table 371</td>
+    </tr>
+    <tr>
+      <th>ARIA Specification</th>
+      <td>TBD</td>
+    </tr>
+    <tr>
+      <th>Analogous HTML Element</th>
+      <td>Use WAI-ARIA mapping</td>
+    </tr>
+    <tr><th>MSAA + IAccessible2</th><td>Use WAI-ARIA mapping</td></tr>
+    <tr><th><abbr title="User Interface Automation">UIA</abbr></th><td>Use WAI-ARIA mapping</td></tr>
+    <tr><th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th><td>Use WAI-ARIA mapping</td></tr>
+    <tr><th><abbr title="macOS Accessibility Protocol">AX API</abbr></th><td>Use WAI-ARIA mapping</td></tr>
+    <tr><th><abbr title="Notes">Notes:</abbr></th><td></td></tr>
   </tbody>
 </table>
 
@@ -4688,29 +4711,6 @@
     <tr><th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th><td>Use WAI-ARIA mapping</td></tr>
     <tr><th><abbr title="macOS Accessibility Protocol">AX API</abbr></th><td>Use WAI-ARIA mapping</td></tr>
     <tr><th><abbr title="Notes">Notes:</abbr></th><td></td></tr>
-  </tbody>
-</table>
-
-<h4 id="pdf-th-headers-set">`TH` <span class="el-context">(`Scope` is not set and `Headers` array is set)</span></h4>
-<table class="data" aria-labelledby="pdf-th-headers-set">
-  <tbody>
-    <tr>
-      <th>PDF Specification</th>
-      <td>ISO 32000-2:2020, 14.8.4.8.3 Table structure types, Table 371</td>
-    </tr>
-    <tr>
-      <th>ARIA Specification</th>
-      <td><a class="core-mapping" href="#role-map-cell">Role: `cell`</a></td>
-    </tr>
-    <tr>
-      <th>Analogous HTML Element</th>
-      <td><a class="html-mapping" href="#el-th">Role: `th`</a></td>
-    </tr>
-    <tr><th>MSAA + IAccessible2</th><td>Use WAI-ARIA mapping</td></tr>
-    <tr><th><abbr title="User Interface Automation">UIA</abbr></th><td>Use WAI-ARIA mapping</td></tr>
-    <tr><th><abbr title="Accessibility Toolkit">ATK</abbr>/<abbr title="Assistive Technology - Service Provider Interface">AT-SPI</abbr></th><td>Use WAI-ARIA mapping</td></tr>
-    <tr><th><abbr title="macOS Accessibility Protocol">AX API</abbr></th><td>Use WAI-ARIA mapping</td></tr>
-    <tr><th><abbr title="Notes">Notes:</abbr></th><td><span class="property">Note from PDFa: HTML uses `Headers` array / IDs for `TH` and `TD`</span></td></tr>
   </tbody>
 </table>
 
